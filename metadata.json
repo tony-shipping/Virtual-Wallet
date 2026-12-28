@@ -1,0 +1,6 @@
+{
+  "name": "PGON Wallet",
+  "description": "Виртуальный кошелёк PGON Wallet в Telegram: быстрое пополнение и вывод средств, оплата покупок по QR-коду СБП с прозрачным курсом и поддержкой 24/7",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
